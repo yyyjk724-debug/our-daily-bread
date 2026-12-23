@@ -1,2 +1,17 @@
-// 공개 가능한 설정만 입력하세요. service_role / secret 키 금지.
-window.PAIR_CONFIG = { url: "", publishableKey: "", pair: "이헌현서", names: "차이헌 · 이현서", accounts: [{nickname:"라쿵",email:"reader-one@example.invalid"},{nickname:"독자 2",email:"reader-two@example.invalid"}] };
+// Our Daily Bread - Public Configuration
+window.PAIR_CONFIG = {
+  url: "https://moxizzxwqvswgofkajds.supabase.co",
+  publishableKey: "sb_publishable_kZNGJTq-u0SNZFEeImXKvQ_6E4Jex2S",
+  pair: "이헌현서",
+  names: "차이헌 · 이현서",
+  accounts: [
+    {
+      nickname: "차이헌",
+      email: "reader-one@example.invalid"
+    },
+    {
+      nickname: "이현서",
+      email: "reader-two@example.invalid"
+    }
+  ]
+};
