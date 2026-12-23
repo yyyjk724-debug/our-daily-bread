@@ -1,0 +1,26 @@
+{
+  "passed": [
+    "PC 홈 / 사진·메뉴 표시",
+    "전체 29개 구간 목차",
+    "본문 페이지 분할 / 원문 표시",
+    "드래그 선택 / 문장 댓글 / 자동 형광펜",
+    "형광펜 클릭 및 답글 저장",
+    "실제 캔버스 낙서 / 배치 확대 저장",
+    "다음 페이지 / 책갈피 저장",
+    "새 작품 저장 / 목차 생성",
+    "날짜 조건 편지 저장",
+    "메뉴 전환 후 임시 세션 내 데이터 유지 (IndexedDB 재시작 테스트 아님)",
+    "모바일 7개 메뉴 / 본문 가로 스크롤 없음"
+  ],
+  "pageErrors": [],
+  "environment": "Chromium headless, set_content, in-memory fallback because administrator blocks file/HTTP navigation and IndexedDB",
+  "not_tested": [
+    "real Supabase auth, SQL and RLS execution",
+    "two-device synchronization",
+    "IndexedDB restart persistence",
+    "actual GitHub Pages/PWA deployment",
+    "native mobile swipe",
+    "audio playback"
+  ],
+  "javascript_syntax": "app.js and sw.js passed node --check"
+}

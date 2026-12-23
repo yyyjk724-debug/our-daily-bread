@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "pair": "페어명",
+  "names": "캐릭터 A · 캐릭터 B",
+  "works": [],
+  "comments": [],
+  "profiles": [
+    {
+      "name": "캐릭터 A",
+      "details": ""
+    },
+    {
+      "name": "캐릭터 B",
+      "details": ""
+    }
+  ],
+  "archive": [],
+  "ost": []
+}
